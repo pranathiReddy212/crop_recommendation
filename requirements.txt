@@ -1,0 +1,6 @@
+Flask==3.0.3
+pymongo==4.7.2
+Werkzeug==3.0.3
+gunicorn==22.0.0
+dnspython==2.6.1
+python-dotenv==1.0.1
